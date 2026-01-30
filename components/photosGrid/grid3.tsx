@@ -69,7 +69,7 @@ export default function Grid3() {
             <div className="relative w-full h-full">
               <div className="w-full h-full bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center border-2 border-white/20 overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&h=800&fit=crop" 
+                  src="/pose8.jpeg" 
                   alt="Yoga Practice"
                   className="w-full h-full object-cover"
                 />

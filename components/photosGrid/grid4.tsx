@@ -23,7 +23,7 @@ export default function Grid4() {
           <div className="h-full w-full ">
             <div className="w-full h-full bg-white/10 backdrop-blur-sm rounded-lg flex items-center justify-center border border-white/20 overflow-hidden">
               <img 
-                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=800&fit=crop" 
+                src="/pose7.jpeg" 
                 alt="Yoga Practice"
                 className="w-full h-full object-cover"
               />
@@ -43,7 +43,7 @@ export default function Grid4() {
           <div className="h-full w-full ">
             <div className="w-full h-full bg-white/10 backdrop-blur-sm rounded-lg flex items-center justify-center border border-white/20 overflow-hidden">
               <img 
-                src="https://images.unsplash.com/photo-1508615039623-a25605d2b022?w=600&h=800&fit=crop" 
+                src="/pose5.jpeg" 
                 alt="Yoga Practice"
                 className="w-full h-full object-cover"
               />
